@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T04:16:58Z",
+  "updated_at": "2026-12-08T08:13:09Z",
   "indicator_count": 8,
   "indicators": [
     {
@@ -18,11 +18,11 @@
       "name": "IPC, variación anual",
       "series_id": "F074.IPC.V12.Z.EP23.C.M",
       "frequency": "MONTHLY",
-      "value": 4.5,
+      "value": 4.8,
       "unit": "%",
-      "display_value": "4,50%",
-      "reference_date": "2026-10-01",
-      "period": "oct 2026"
+      "display_value": "4,80%",
+      "reference_date": "2026-11-01",
+      "period": "nov 2026"
     },
     {
       "id": "desempleo",
@@ -54,19 +54,19 @@
       "value": 4.5,
       "unit": "%",
       "display_value": "4,50%",
-      "reference_date": "2026-12-07",
-      "period": "7 dic 2026"
+      "reference_date": "2026-12-09",
+      "period": "9 dic 2026"
     },
     {
       "id": "dolar",
       "name": "Dólar observado",
       "series_id": "F073.TCO.PRE.Z.D",
       "frequency": "DAILY",
-      "value": 1035.9,
+      "value": 1028.39,
       "unit": "CLP/USD",
-      "display_value": "1.035,90 $/USD",
-      "reference_date": "2026-12-07",
-      "period": "7 dic 2026"
+      "display_value": "1.028,39 $/USD",
+      "reference_date": "2026-12-09",
+      "period": "9 dic 2026"
     },
     {
       "id": "uf",

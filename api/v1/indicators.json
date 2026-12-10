@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T07:41:31Z",
+  "updated_at": "2026-12-10T11:18:13Z",
   "indicator_count": 8,
   "indicators": [
     {
@@ -54,30 +54,30 @@
       "value": 4.5,
       "unit": "%",
       "display_value": "4,50%",
-      "reference_date": "2026-12-09",
-      "period": "9 dic 2026"
+      "reference_date": "2026-12-10",
+      "period": "10 dic 2026"
     },
     {
       "id": "dolar",
       "name": "Dólar observado",
       "series_id": "F073.TCO.PRE.Z.D",
       "frequency": "DAILY",
-      "value": 1028.39,
+      "value": 1024.18,
       "unit": "CLP/USD",
-      "display_value": "1.028,39 $/USD",
-      "reference_date": "2026-12-09",
-      "period": "9 dic 2026"
+      "display_value": "1.024,18 $/USD",
+      "reference_date": "2026-12-10",
+      "period": "10 dic 2026"
     },
     {
       "id": "uf",
       "name": "UF",
       "series_id": "F073.UFF.PRE.Z.D",
       "frequency": "DAILY",
-      "value": 41501.94,
+      "value": 41750.95,
       "unit": "CLP",
-      "display_value": "$41.501,94",
-      "reference_date": "2026-12-09",
-      "period": "9 dic 2026"
+      "display_value": "$41.750,95",
+      "reference_date": "2027-01-09",
+      "period": "9 ene 2027"
     },
     {
       "id": "utm",

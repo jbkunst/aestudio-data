@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T16:47:42Z",
+  "updated_at": "2026-12-16T15:39:30Z",
   "indicator_count": 8,
   "indicators": [
     {
@@ -51,22 +51,22 @@
       "name": "TPM",
       "series_id": "F022.TPM.TIN.D001.NO.Z.D",
       "frequency": "DAILY",
-      "value": 4.5,
+      "value": 4.75,
       "unit": "%",
-      "display_value": "4,50%",
-      "reference_date": "2026-12-15",
-      "period": "15 dic 2026"
+      "display_value": "4,75%",
+      "reference_date": "2026-12-16",
+      "period": "16 dic 2026"
     },
     {
       "id": "dolar",
       "name": "Dólar observado",
       "series_id": "F073.TCO.PRE.Z.D",
       "frequency": "DAILY",
-      "value": 1030.7,
+      "value": 1023.86,
       "unit": "CLP/USD",
-      "display_value": "1.030,70 $/USD",
-      "reference_date": "2026-12-15",
-      "period": "15 dic 2026"
+      "display_value": "1.023,86 $/USD",
+      "reference_date": "2026-12-16",
+      "period": "16 dic 2026"
     },
     {
       "id": "uf",

@@ -5,8 +5,8 @@
   "kind": "official",
   "official": true,
   "source": "Banco Central de Chile",
-  "fetched_at": "2026-12-23T03:20:59Z",
-  "last_observation": "2026-12-23",
+  "fetched_at": "2026-12-24T03:15:35Z",
+  "last_observation": "2026-12-24",
   "observations": [
     {
       "date": "1982-08-09",
@@ -44275,6 +44275,10 @@
     {
       "date": "2026-12-23",
       "value": 1010.87
+    },
+    {
+      "date": "2026-12-24",
+      "value": 1017.05
     }
   ]
 }

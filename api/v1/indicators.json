@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T03:15:35Z",
+  "updated_at": "2026-12-25T03:04:23Z",
   "indicator_count": 8,
   "indicators": [
     {
@@ -54,19 +54,19 @@
       "value": 4.75,
       "unit": "%",
       "display_value": "4,75%",
-      "reference_date": "2026-12-24",
-      "period": "24 dic 2026"
+      "reference_date": "2026-12-28",
+      "period": "28 dic 2026"
     },
     {
       "id": "dolar",
       "name": "Dólar observado",
       "series_id": "F073.TCO.PRE.Z.D",
       "frequency": "DAILY",
-      "value": 1017.05,
+      "value": 1015.18,
       "unit": "CLP/USD",
-      "display_value": "1.017,05 $/USD",
-      "reference_date": "2026-12-24",
-      "period": "24 dic 2026"
+      "display_value": "1.015,18 $/USD",
+      "reference_date": "2026-12-28",
+      "period": "28 dic 2026"
     },
     {
       "id": "uf",

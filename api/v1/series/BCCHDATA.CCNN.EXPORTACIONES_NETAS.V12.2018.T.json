@@ -9,7 +9,7 @@
   "operation": "subtract",
   "formula": "F033.XBS.V12.R.Z.2018.0.T - F033.IBS.V12.R.Z.2018.0.T",
   "reference_url": "https://si3.bcentral.cl/setgraficos/data/chart.aspx?codchart=GRAF_CCNN_CONTRIPIB_2018&periodo=largo",
-  "fetched_at": "2026-12-27T02:34:01Z",
+  "fetched_at": "2026-12-28T02:52:20Z",
   "last_observation": "2026-07-01",
   "observations": [
     {

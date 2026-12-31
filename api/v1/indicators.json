@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T03:32:36Z",
+  "updated_at": "2026-12-31T04:04:01Z",
   "indicator_count": 8,
   "indicators": [
     {
@@ -29,11 +29,11 @@
       "name": "Desocupación, sin ajuste estacional",
       "series_id": "F049.DES.TAS.INE9.10.M",
       "frequency": "MONTHLY",
-      "value": 9.97653277521332,
+      "value": 9.65636950742317,
       "unit": "%",
-      "display_value": "9,98%",
-      "reference_date": "2026-10-01",
-      "period": "ago-sep-oct 2026"
+      "display_value": "9,66%",
+      "reference_date": "2026-11-01",
+      "period": "sep-oct-nov 2026"
     },
     {
       "id": "imacec",
@@ -54,19 +54,19 @@
       "value": 4.75,
       "unit": "%",
       "display_value": "4,75%",
-      "reference_date": "2026-12-30",
-      "period": "30 dic 2026"
+      "reference_date": "2027-01-04",
+      "period": "4 ene 2027"
     },
     {
       "id": "dolar",
       "name": "Dólar observado",
       "series_id": "F073.TCO.PRE.Z.D",
       "frequency": "DAILY",
-      "value": 1021.95,
+      "value": 1025.86,
       "unit": "CLP/USD",
-      "display_value": "1.021,95 $/USD",
-      "reference_date": "2026-12-30",
-      "period": "30 dic 2026"
+      "display_value": "1.025,86 $/USD",
+      "reference_date": "2027-01-04",
+      "period": "4 ene 2027"
     },
     {
       "id": "uf",
